@@ -164,7 +164,7 @@ In the example below, we will create a value without checking if the table, as w
 
 ### Get Key:Value with DynoPM in Dyno
 
-Here is the most "complicated" part to understand. It's not hard to understand, you just have to understand [how Dyno works when you send inputPacket](#how-dynopm-and-dyno-work-when-i-send-inputpacket-?).
+Here is the most "complicated" part to understand. It's not hard to understand, you just have to understand [how Dyno works when you send inputPacket](#how-dynopm-and-dyno-work-when-i-send-inputpacket-).
 We'll send an inputPacket to Dyno that asks him to retrieve an information
 
     $pk = new inputPacket();
