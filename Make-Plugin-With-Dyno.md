@@ -1,5 +1,3 @@
-# Make Plugin With DynoPM
-
 > To begin with, when we talk about Dyno, we are not talking about DynoPM. Dyno is the program that manages the bases. DynoPM is the plugin for PocketMine that uses the Dyno API.
 
 ## Connection with Dyno using DynoPM
