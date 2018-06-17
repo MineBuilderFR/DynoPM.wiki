@@ -1,4 +1,4 @@
-# __Welcome to the _DynoPM_ wiki! __ <img src="https://github.com/MineBuilderFR/DynoPM/blob/master/icon.png" width="50px" height="50px">
+# Welcome to the _DynoPM_ wiki! <img src="https://github.com/MineBuilderFR/DynoPM/blob/master/icon.png" width="50px" height="50px">
 Implementing Dyno for PocketMine-MP 
 
 # Navigation
