@@ -68,7 +68,7 @@ This is why DynoPM has an integrated function to avoid this, it is advisable to 
         $dynoDesc = "My Super Dyno Desc";
          DynoPM::getInstance()->addPluginSyncWithDynoDescription($this, $dynoDesc);
          if (($this->dyno = DynoPM::getInstance()->getDynoByDescription($dynoDesc)) === null) {
-            $this->getServer->getPluginManager()->disablePlugin($this);
+            $this->getServer()->getPluginManager()->disablePlugin($this);
             return;
         }
         $this->getServer()->getLogger()->info("Plugin Started !");
