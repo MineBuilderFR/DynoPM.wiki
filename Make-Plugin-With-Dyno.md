@@ -232,8 +232,8 @@ public function outPut(OutputPacketReceivedEvent $event)
 {
     $packet = $event->getPacket();
     if($packet->tunnelKey == "My Key"){
-        echo $packet->getter[0]; //If the value of Hello were "Yo !" it would return "Yo !"
-        echo $packet->getter[1] //If the value of "I like Apple" were "true" (bool) it would return "true"
+        echo $packet->getter[0]; //If the value of Hello were "Yo !" (string) it would return "Yo !" (string)
+        echo $packet->getter[1] //If the value of "I like Apple" were "true" (bool) it would return "true" (bool)
         var_dump($packet);
     }
 }    
@@ -263,8 +263,8 @@ public function outPut(OutputPacketReceivedEvent $event)
 {
     $packet = $event->getPacket();
     if($packet->tunnelKey == "My Key"){
-        echo $packet->getter["I want get Hello"]; //If the value of Hello were "Yo !" it would return "Yo !"
-        echo $packet->getter["I want get Apple"] //If the value of "I like Apple" were "true" (bool) it would return "true"
+        echo $packet->getter["I want get Hello"]; //If the value of "I want get Hello" were "Yo !" (string) it would return "Yo !" (string)
+        echo $packet->getter["I want get Apple"] //If the value of "I like Apple" were "true" (bool) it would return "true" (bool)
         var_dump($packet);
     }
 }
@@ -340,7 +340,7 @@ $final = new inputPacketLib();
 $final = $final
      ->getBase("Your Base Name")
      ->getTable("Your Table Name")
-     ->valueMath("Your Key")->addition(2) //If the value was 2, it will go to 4 
+     ->valueMath("Your Key")->addition(2) //If the value of key is 2 (int), it will go to 4 (int)
      ->finalInput();
 $pk->input = $final;
 $this->getDyno()->sendDataPacket($pk);
