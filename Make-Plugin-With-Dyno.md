@@ -8,18 +8,20 @@ Once DynoPM was installed on your PocketMine server, a configuration was generat
 
 This file looks like this: 
 
-    # Configuration Dyno PocketMine !
-    # Do not delete this line
-    ConfigVersion: 1.0
+```
+# Configuration Dyno PocketMine !
+# Do not delete this line
+ConfigVersion: 1.0
     
-    enabled: true
+enabled: true
     
-    dynos:
-     - enabled: false
-       ip: 127.0.0.1
-       port: 10102
-       description: "Dyno PM"
-       password: DynoPasswordHere
+dynos:
+ - enabled: false
+   ip: 127.0.0.1
+   port: 10102
+   description: "Dyno PM"
+   password: DynoPasswordHere
+```
 
 To be able to connect to Dyno, you must switch `Enabled` to true in the `dynos` section. After that, write down your Dyno IDs. <br/>
 
@@ -30,17 +32,19 @@ You can connect to more than one Dyno at a time!
 
 Example:
    
-    dynos:
-         - enabled: true
-           ip: 127.0.0.1
-           port: 10102
-           description: "My Super Dyno A"
-           password: BestPasswordA
-         - enabled: true
-           ip: 127.0.0.1
-           port: 10103
-           description: "My Super Dyno B"
-           password: BestPasswordB
+```
+dynos:
+     - enabled: true
+       ip: 127.0.0.1
+       port: 10102
+       description: "My Super Dyno A"
+       password: BestPasswordA
+     - enabled: true
+       ip: 127.0.0.1
+       port: 10103
+       description: "My Super Dyno B"
+       password: BestPasswordB
+```
 
 ## Use DynoPM on my plugin
 To connected to dyno on your plugin, there are several solutions. But only one is recommended.
