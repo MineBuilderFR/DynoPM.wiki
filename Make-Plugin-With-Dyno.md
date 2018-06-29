@@ -157,7 +157,8 @@ $final = $final
 $pk->input = $final;
 $this->getDyno()->sendDataPacket($pk);
 ```
-    
+> finalInput() transform the requete into json : It is therefore essential to add finalInput() at the end if you want the request to work
+
 ### Put Key:Value with DynoPM in Dyno
 To be able to put a value, it is necessary that the base exists and that the table exists otherwise it will return an exception
 
